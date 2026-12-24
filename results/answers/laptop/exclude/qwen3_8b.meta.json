@@ -1,0 +1,32 @@
+{
+ "device": "laptop",
+ "model": "qwen3:8b",
+ "think": false,
+ "gen_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 20260902,
+  "num_predict": 600,
+  "num_gpu": 0
+ },
+ "digest": "500a1f067a9f",
+ "cold_first_response_ms": 8918,
+ "load_ms": 6305,
+ "ollama_ps_size_mb": 6354,
+ "size_vram_mb": 0,
+ "gpu_used_before_mb": 15,
+ "gpu_used_after_warmup_mb": 15,
+ "ollama_rss_after_warmup_mb": 6255,
+ "bench_rss_mb": 526,
+ "mem_before": {
+  "avail_mb": 12033,
+  "swap_used_mb": 1624
+ },
+ "mem_after_warmup": {
+  "avail_mb": 5969,
+  "swap_used_mb": 1740
+ },
+ "retrieval_load_s": 2.49,
+ "ts": "2026-10-01T07:45:01",
+ "condition": "exclude"
+}

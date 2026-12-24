@@ -1,0 +1,32 @@
+{
+ "device": "laptop",
+ "model": "ministral-3:8b-instruct-2512-q4_K_M",
+ "think": null,
+ "gen_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 20260902,
+  "num_predict": 600,
+  "num_gpu": 0
+ },
+ "digest": "1922accd5827",
+ "cold_first_response_ms": 33342,
+ "load_ms": 7571,
+ "ollama_ps_size_mb": 6350,
+ "size_vram_mb": 0,
+ "gpu_used_before_mb": 15,
+ "gpu_used_after_warmup_mb": 15,
+ "ollama_rss_after_warmup_mb": 7094,
+ "bench_rss_mb": 698,
+ "mem_before": {
+  "avail_mb": 12393,
+  "swap_used_mb": 1077
+ },
+ "mem_after_warmup": {
+  "avail_mb": 5316,
+  "swap_used_mb": 1077
+ },
+ "retrieval_load_s": 2.51,
+ "ts": "2026-10-04T16:49:38",
+ "condition": "include"
+}

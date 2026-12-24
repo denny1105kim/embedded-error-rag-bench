@@ -1,0 +1,31 @@
+{
+ "device": "workstation",
+ "model": "gemma3:4b",
+ "think": null,
+ "gen_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 20260902,
+  "num_predict": 600
+ },
+ "digest": "a2af6cc3eb7f",
+ "cold_first_response_ms": 3522,
+ "load_ms": 2914,
+ "ollama_ps_size_mb": 2889,
+ "size_vram_mb": 2889,
+ "gpu_used_before_mb": 510,
+ "gpu_used_after_warmup_mb": 4663,
+ "ollama_rss_after_warmup_mb": 970,
+ "bench_rss_mb": 1040,
+ "mem_before": {
+  "avail_mb": 54080,
+  "swap_used_mb": 0
+ },
+ "mem_after_warmup": {
+  "avail_mb": 53711,
+  "swap_used_mb": 0
+ },
+ "retrieval_load_s": 1.99,
+ "ts": "2026-10-02T14:49:27",
+ "condition": "include"
+}

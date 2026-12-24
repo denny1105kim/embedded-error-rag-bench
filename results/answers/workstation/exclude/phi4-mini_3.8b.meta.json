@@ -1,0 +1,31 @@
+{
+ "device": "workstation",
+ "model": "phi4-mini:3.8b",
+ "think": null,
+ "gen_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 20260902,
+  "num_predict": 600
+ },
+ "digest": "78fad5d182a7",
+ "cold_first_response_ms": 2198,
+ "load_ms": 2131,
+ "ollama_ps_size_mb": 3529,
+ "size_vram_mb": 3529,
+ "gpu_used_before_mb": 552,
+ "gpu_used_after_warmup_mb": 4374,
+ "ollama_rss_after_warmup_mb": 1000,
+ "bench_rss_mb": 978,
+ "mem_before": {
+  "avail_mb": 53464,
+  "swap_used_mb": 0
+ },
+ "mem_after_warmup": {
+  "avail_mb": 53112,
+  "swap_used_mb": 0
+ },
+ "retrieval_load_s": 3.59,
+ "ts": "2026-09-30T23:49:24",
+ "condition": "exclude"
+}

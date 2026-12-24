@@ -1,0 +1,31 @@
+{
+ "device": "workstation",
+ "model": "ministral-3:8b-instruct-2512-q4_K_M",
+ "think": null,
+ "gen_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 20260902,
+  "num_predict": 600
+ },
+ "digest": "1922accd5827",
+ "cold_first_response_ms": 4303,
+ "load_ms": 3889,
+ "ollama_ps_size_mb": 6046,
+ "size_vram_mb": 6046,
+ "gpu_used_before_mb": 524,
+ "gpu_used_after_warmup_mb": 7660,
+ "ollama_rss_after_warmup_mb": 826,
+ "bench_rss_mb": 1055,
+ "mem_before": {
+  "avail_mb": 53013,
+  "swap_used_mb": 0
+ },
+ "mem_after_warmup": {
+  "avail_mb": 52799,
+  "swap_used_mb": 0
+ },
+ "retrieval_load_s": 1.96,
+ "ts": "2026-09-30T18:11:01",
+ "condition": "exclude"
+}

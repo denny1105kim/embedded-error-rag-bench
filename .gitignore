@@ -1,0 +1,21 @@
+# generated locally
+index/
+index_*/
+runs/
+data/raw/
+data/stackexchange/
+data/candidates.jsonl
+data/extract/
+data/check/
+data/corpus.jsonl
+data/corpus_checked.jsonl
+
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

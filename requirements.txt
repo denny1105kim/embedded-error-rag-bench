@@ -1,0 +1,8 @@
+# Versions used for the published runs (Python 3.12 or newer).
+faiss-cpu==1.13.2
+rank-bm25==0.2.2
+networkx==3.6.1
+sentence-transformers==5.3.0
+numpy>=2.0
+matplotlib>=3.9
+pytest>=8.0

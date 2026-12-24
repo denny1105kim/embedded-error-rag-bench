@@ -1,0 +1,5 @@
+Config,Source case in top 3,Source case in top 5
+Dense,49/50 (98%),50/50 (100%)
+Hybrid,49/50 (98%),49/50 (98%)
+Graph,44/50 (88%),44/50 (88%)
+Vector+Graph,10/50 (20%),13/50 (26%)

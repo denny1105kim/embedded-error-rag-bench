@@ -1,0 +1,14 @@
+Model,Laptop (CPU) No-RAG,Laptop (CPU) Dense,Laptop (CPU) Hybrid,Laptop (CPU) Graph,Laptop (CPU) Vector+Graph,Workstation (GPU) No-RAG,Workstation (GPU) Dense,Workstation (GPU) Hybrid,Workstation (GPU) Graph,Workstation (GPU) Vector+Graph
+Ministral 3 8B,38,46,52,38,44,36,42,50,38,46
+Granite 4.2 8B,22,12,14,8,12,18,16,14,12,14
+Qwen3 8B,24,40,44,36,42,20,32,38,36,36
+Gemma 3n E4B,12,28,22,18,32,10,22,28,24,32
+EXAONE 3.5 7.8B,24,28,40,36,30,28,30,34,30,32
+Qwen2.5-Coder 7B,32,34,42,28,38,36,38,38,26,36
+Qwen3.5 4B,22,30,30,32,30,26,34,30,30,28
+Gemma 3 4B,12,26,22,26,20,14,20,22,28,20
+Qwen3 4B,28,30,28,24,32,26,26,30,22,32
+Phi-4-mini 3.8B,22,38,40,24,22,22,34,36,22,30
+Ministral 3 3B,24,32,42,32,34,18,24,40,38,40
+Granite 4.0 Micro-H 3B,30,32,36,14,30,28,34,40,20,38
+Qwen2.5-Coder 3B,14,20,30,18,32,16,24,20,22,30

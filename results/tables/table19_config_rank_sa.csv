@@ -1,0 +1,9 @@
+Device,Rank,Config,"SA, source case excluded","SA, source case included"
+Laptop (CPU),1,Hybrid,14.3,77.2
+Laptop (CPU),2,Dense,13.8,76.2
+Laptop (CPU),3,Vector+Graph,13.2,18.8
+Laptop (CPU),4,Graph,9.1,68.5
+Workstation (GPU),1,Hybrid,13.2,76.8
+Workstation (GPU),1,Vector+Graph,13.2,18.9
+Workstation (GPU),3,Dense,12.2,77.1
+Workstation (GPU),4,Graph,8.8,68.5

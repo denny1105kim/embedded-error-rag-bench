@@ -1,0 +1,14 @@
+Rank,Laptop (CPU) model,SR excluded / included,Rank,Workstation (GPU) model,SR excluded / included
+1,Ministral 3 8B,45.0 / 78.0,1,Ministral 3 8B,44.0 / 80.0
+2,Qwen3 8B,40.5 / 78.5,2,Ministral 3 3B,35.5 / 76.0
+3,Qwen2.5-Coder 7B,35.5 / 73.5,2,Qwen3 8B,35.5 / 78.0
+4,Ministral 3 3B,35.0 / 74.0,4,Qwen2.5-Coder 7B,34.5 / 78.5
+5,EXAONE 3.5 7.8B,33.5 / 69.0,5,Granite 4.0 Micro-H 3B,33.0 / 69.0
+6,Phi-4-mini 3.8B,31.0 / 69.0,6,EXAONE 3.5 7.8B,31.5 / 72.5
+7,Qwen3.5 4B,30.5 / 76.0,7,Phi-4-mini 3.8B,30.5 / 71.5
+8,Qwen3 4B,28.5 / 70.0,7,Qwen3.5 4B,30.5 / 74.0
+9,Granite 4.0 Micro-H 3B,28.0 / 68.0,9,Qwen3 4B,27.5 / 72.0
+10,Gemma 3n E4B,25.0 / 72.0,10,Gemma 3n E4B,26.5 / 71.5
+10,Qwen2.5-Coder 3B,25.0 / 73.5,11,Qwen2.5-Coder 3B,24.0 / 72.5
+12,Gemma 3 4B,23.5 / 71.5,12,Gemma 3 4B,22.5 / 72.0
+13,Granite 4.2 8B,11.5 / 72.5,13,Granite 4.2 8B,14.0 / 72.5

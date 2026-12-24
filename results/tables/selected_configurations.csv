@@ -1,0 +1,6 @@
+Device,Model + Hybrid,Role,SR / SA excluded,SR / SA included,"Seconds, excluded / included"
+Laptop (CPU),Qwen3 8B,selected,44 / 18,94 / 84,67.97 / 64.35
+Laptop (CPU),Ministral 3 8B,alternative,52 / 22,92 / 78,140.98 / 105.34
+Laptop (CPU),Granite 4.0 Micro-H 3B,faster alternative,36 / 22,80 / 72,23.79 / 24.53
+Workstation (GPU),Ministral 3 8B,selected,50 / 18,96 / 80,4.04 / 3.25
+Workstation (GPU),Qwen3 8B,alternative,38 / 20,94 / 90,1.92 / 1.63

@@ -1,0 +1,5 @@
+Config,Laptop (CPU) SR,Laptop (CPU) SA,Workstation (GPU) SR,Workstation (GPU) SA
+Dense,89.2,76.2,90.8,77.1
+Hybrid,89.2,77.2,90.2,76.8
+Graph,81.4,68.5,82.2,68.5
+Vector+Graph,31.1,18.8,32.3,18.9

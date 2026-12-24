@@ -1,0 +1,6 @@
+Config,Mean SR,Mean SA
+No-RAG,68.1,26.6
+Dense,69.5,32.4
+Hybrid,69.0,29.4
+Graph,64.6,27.5
+Vector+Graph,64.6,23.4

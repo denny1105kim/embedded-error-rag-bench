@@ -1,0 +1,9 @@
+Model,Laptop (CPU) accuracy,Laptop (CPU) time,Laptop (CPU) total,Workstation (GPU) accuracy,Workstation (GPU) time,Workstation (GPU) total
+Qwen3 8B,5,0,5,4,0,4
+Ministral 3 8B,4,0,4,4,0,4
+Qwen2.5-Coder 7B,2,0,2,3,0,3
+Qwen2.5-Coder 3B,1,1,2,1,1,2
+Gemma 3 4B,1,1,2,0,1,1
+Qwen3.5 4B,2,0,2,0,0,0
+Granite 4.0 Micro-H 3B,0,1,1,0,1,1
+Ministral 3 3B,0,0,0,1,0,1

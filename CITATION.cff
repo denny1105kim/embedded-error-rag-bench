@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the thesis below."
+title: "embedded-error-rag-bench"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Jaehyeon
+license: MIT
+repository-code: "https://github.com/denny1105kim/embedded-error-rag-bench"
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Comparative Performance Analysis of Combinations of Local LLMs and RAG Retrieval Methods in a Closed-Network Environment: Focusing on the Diagnosis of Build and Runtime Errors in Embedded Software"
+  authors:
+    - family-names: Kim
+      given-names: Jaehyeon
+  institution:
+    name: "Graduate School of Information and Communication Technology, Ajou University"
+  year: 2027
+  month: 2

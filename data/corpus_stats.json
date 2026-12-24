@@ -1,0 +1,72 @@
+{
+ "records": 7150,
+ "source": {
+  "GitHub issues": 5529,
+  "Stack Overflow": 1368,
+  "GCC Bugzilla": 188,
+  "Stack Exchange sites": 65
+ },
+ "error_class": {
+  "build_config": 3564,
+  "linking": 2507,
+  "memory": 558,
+  "api_runtime": 521
+ },
+ "fix_scope": {
+  "config": 3053,
+  "environment": 2762,
+  "code_local": 1335
+ },
+ "error_type": {
+  "other": 2086,
+  "link.undefined_reference": 1645,
+  "build.make": 961,
+  "build.cmake": 850,
+  "link.missing_library": 411,
+  "runtime.api_misuse": 408,
+  "link.multiple_definition": 266,
+  "runtime.bounds_overflow": 163,
+  "runtime.null_deref": 151,
+  "runtime.lifetime": 80,
+  "runtime.uninitialized": 72,
+  "runtime.alloc_failure": 57
+ },
+ "language": {
+  "c": 4200,
+  "cpp": 2950
+ },
+ "platform": {
+  "embedded": 4381,
+  "linux": 1945,
+  "windows": 419,
+  "macos": 260,
+  "unknown": 145
+ },
+ "toolchain_family": {
+  "buildsys": 2730,
+  "embedded": 2421,
+  "gcc": 1194,
+  "clang": 324,
+  "unknown": 194,
+  "gpu": 191,
+  "msvc": 96
+ },
+ "build_stage": {
+  "build_config": 2560,
+  "link": 2239,
+  "dependency": 1202,
+  "runtime": 1149
+ },
+ "domains": {
+  "soc_arch": 3413,
+  "toolchain": 3017,
+  "vendor_sdk": 2007,
+  "kernel_bsp": 1277,
+  "rtos": 1047,
+  "android_ndk": 978,
+  "yocto": 785,
+  "driver": 711,
+  "buildroot": 671,
+  "gpu_graphics": 554
+ }
+}
